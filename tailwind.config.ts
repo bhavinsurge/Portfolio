@@ -1,3 +1,4 @@
+import { purple } from "@mui/material/colors";
 import type { Config } from "tailwindcss";
 
 export default {
